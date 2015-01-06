@@ -20,6 +20,8 @@
 <div id="kitty">Hello kitty</div>
 ```
 
+***
+
 **jQuery**
 ```html
 <script>
