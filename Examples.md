@@ -42,7 +42,7 @@
 
 **jQuery.noscript**
 ```html
-<a href="#" data-slideToggle="#kitty" data-duration="fast">Toggle that div</a>
+<a href="#" data-slideToggle="#kitty" data-duration="fast">Toggle kitty</a>
 <div id="kitty">Hello kitty</div>
 ```
 
