@@ -23,7 +23,7 @@
 
 ***
 
-### Side toggle + duration
+### Slide toggle + duration
 **jQuery**
 ```html
 <script>
@@ -48,24 +48,25 @@
 
 ***
 
+### AJAX load
 **jQuery**
 ```html
 <script>
     $(document).ready(function()
     {
-        $("#kitty-toggle").on("click", function(e)
+        $("#kitty-load").on("click", function(e)
         {
-            $("#kitty").slideToggle("fast");
+            $("#kitty").load("/kitty.html");
             e.preventDefault();
         });
     });
 </script>
-<a id="kitty-toggle" href="#">Toggle that div</a>
-<div id="kitty">Hello kitty</div>
+<a id="kitty-load" href="#">Load kitty</a>
+<div id="kitty"></div>
 ```
 
 **jQuery.noscript**
 ```html
-<a href="#" data-slideToggle="#kitty" data-duration="fast">Toggle that div</a>
-<div id="kitty">Hello kitty</div>
+<a href="#" data-load="#kitty" data-url="/kitty.html">Load kitty</a>
+<div id="kitty"></div>
 ```
