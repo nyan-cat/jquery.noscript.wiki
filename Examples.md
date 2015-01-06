@@ -11,13 +11,13 @@
         });
     });
 </script>
-<a id="kitty-toggle" href="#">Toggle that div</a>
+<a id="kitty-toggle" href="#">Toggle kitty</a>
 <div id="kitty">Hello kitty</div>
 ```
 
 **jQuery.noscript**
 ```html
-<a href="#" data-toggle="#kitty">Toggle that div</a>
+<a href="#" data-toggle="#kitty">Toggle kitty</a>
 <div id="kitty">Hello kitty</div>
 ```
 
