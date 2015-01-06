@@ -36,7 +36,7 @@
         });
     });
 </script>
-<a id="kitty-toggle" href="#">Toggle that div</a>
+<a id="kitty-toggle" href="#">Toggle kitty</a>
 <div id="kitty">Hello kitty</div>
 ```
 
